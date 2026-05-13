@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.content-wrapper {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+.edit-form {
+  margin-bottom: 30px;
+  display: flex;
+  align-items: end;
+  gap: 1.5rem;
+}
+
+.edit-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.edit-form input {
+  padding: 13px;
+  border: 2px solid #ddd;
+  font-size: 14px;
+  width: 180px;
+  outline: none;
+  transition: border-color 0.2s;
+  border-radius: 0.5rem;
+}
+
+.edit-form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 3;
+  width: 100px;
+  border-radius: 0.5rem;
+}
+
+.table-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.table-header {
+  display: flex;
+}
+
+.header-cell {
+  width: 180px;
+}
+
+.table-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border: 1px solid #000;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  min-height: 2rem;
+}
+
+.table-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.table-cell {
+  width: 200px;
+  gap: 0.5rem;
+}
+
+.table-cell button {
+  all: unset;
+  margin-left: 10px;
+  cursor: pointer;
+}
